@@ -5,4 +5,5 @@ test('home page shows Checkout title and Make a payment button', async ({ page }
 
   await expect(page.getByRole('heading', { name: 'Checkout' })).toBeVisible();
   await expect(page.getByRole('button', { name: 'Make a payment' })).toBeVisible();
+
 });
